@@ -1,0 +1,340 @@
+.dgl_card_group{
+    display: flex; 
+    justify-content: center; 
+    align-items: center;
+    /* margin: 10% 0; */
+}
+
+.dgl_product_square{
+    background-color: #53bbc3; 
+    background-size: 100%;
+    background-repeat: no-repeat;
+    height: 250px; 
+    width: 250px; 
+    border-radius: 2rem;
+}
+
+.dgl_product_square_outline{
+    background-color: black; 
+    height: 260px; 
+    width: 250px; 
+    border-radius: 2rem; 
+    position: relative; 
+    z-index: -2; 
+    margin-top: 50px;
+}
+
+.dgl_product_square_overlay{
+    background-color: black; 
+    height: 250px; 
+    width: 250px; 
+    border-radius: 2rem; 
+    position: relative; 
+    opacity: 0.4;
+}
+
+.dgl_product_square_text{
+    text-align: center;
+    margin-top: -60%;
+    color: #ffffff;
+    font-size: 40px;
+}
+
+/* .dgl_product_square{
+    background-color: #53bbc3; 
+    background-position: start-end;
+    background-image: url("../CosmicFury_Morpher_Thumbnail_Image.JPG");
+    background-size: 200%;
+    background-repeat: no-repeat;
+    height: 250px; 
+    width: 250px; 
+    border-radius: 2rem;
+} */
+
+/* .dgl_homeProduct{
+    display:flex;
+    justify-content: center; 
+    align-items: center;
+}
+
+.dgl_homeProduct_over{
+    display: flex;
+    background-color: black;
+    margin-bottom: -100%;
+    justify-content: center;
+    align-items: center;
+    opacity: 0.7;
+    z-index: 1;
+    width: 94%;
+    height: 750px;
+    border-radius: 2rem;
+}
+
+.homeProduct_Text{
+    color: white;
+    font-size: 50px;
+    font-weight: bold;
+} */
+
+.dgl_splashscreen{
+    display:flex;
+    justify-content: center; 
+    align-items: center;
+    background-image: url("../CosmicFury_Morpher_Thumbnail_Image.JPG");
+    background-repeat: no-repeat;
+    width: 80%;
+    height: 45%
+}
+
+.dgl_splashscreen_over{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0.7;
+    z-index: 1;
+}
+
+.dgl_splashscreen_over_img{
+    width: 600px;
+    border-radius: 1rem; 
+}
+
+.dgl_footer_newsletter{
+    display: flex; 
+    justify-content: center;
+    background-color: #56bfc6;
+    border-radius: 1.75rem;
+    border-style: thick;
+    border-color: black;
+    border-width: 3px;
+    width: 60%; 
+    padding: 2%;
+    margin: 10% 0 10%;
+    
+}
+
+.dgl_footer_newsletter_box{
+    background-color: #53bbc3;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.dgl_footer_newsletter_label{
+    display: flex;
+    justify-content: center;
+    color: white;
+    font-size: large;
+    margin: 0 10% 5%;
+    text-align: center;
+    font-weight: 500;
+}
+
+.elfsight_card{
+    display: flex; 
+    justify-content: center; 
+    background-color: #56bfc6; 
+    padding: 5% 10% 5%;
+    border-radius: 1.75rem;
+    margin: 10% 0 10%;
+}
+
+.dgl_basket_icon{
+    border-radius: 1.25rem; 
+    width: 60px; 
+    height: 60px; 
+    opacity: 0.5; 
+    background-color: #c35353; 
+    margin-top: -240px; 
+    margin-left: 195px;
+}
+
+.dgl_heart_icon{
+    border-radius: 1.25rem; 
+    width: 60px; 
+    height: 60px; 
+    opacity: 0.5; 
+    background-color: #53bbc3; 
+    margin-top: -70px;
+    margin-left: 195px;
+}
+
+.dgl_share_icon{
+    border-radius: 1.25rem; 
+    width: 60px; 
+    height: 60px; 
+    opacity: 0.5; 
+    background-color: #5cc353; 
+    margin-top: -70px;
+    margin-left: 25px;
+}
+
+@media screen and (min-width: 1396px) {
+
+    .dgl_heart_icon{
+        display: block;
+        border-radius: 1.25rem; 
+        width: 60px; 
+        height: 60px; 
+        opacity: 0.5; 
+        background-color: #53bbc3; 
+        margin-top: -70px; 
+        margin-left: 195px;
+    }
+
+    .dgl_share_icon{
+        display: block;
+        border-radius: 1.25rem; 
+        width: 60px; 
+        height: 60px; 
+        opacity: 0.5; 
+        background-color: #5cc353; 
+        margin-top: -60px;
+        margin-left: 25px;
+    }
+
+}
+
+
+@media screen and (max-width: 1059px) {
+
+    .dgl_product_square{
+        background-color: #53bbc3; 
+        background-size: 100%;
+        background-repeat: no-repeat;
+        height: 200px; 
+        width: 200px; 
+        border-radius: 2rem;
+    }
+
+    .dgl_product_square_overlay{
+        background-color: black; 
+        height: 210px; 
+        width: 200px; 
+        border-radius: 2rem; 
+        position: relative; 
+        margin-top: 50px;
+        opacity: 0.4;
+    } 
+
+    .dgl_product_square_outline{
+        background-color: black; 
+        height: 210px; 
+        width: 200px; 
+        border-radius: 2rem; 
+        position: relative; 
+        z-index: -2; 
+        margin-top: 50px;
+    } 
+
+    .dgl_product_square_text{
+        text-align: center;
+        margin-top: -60%;
+        color: #ffffff;
+        font-size: 30px;
+    }
+
+}
+
+@media screen and (max-width: 845px) {
+   .dgl_product_square{
+    background-color: #53bbc3; 
+    background-size: 100%;
+    background-repeat: no-repeat;
+    height: 175px; 
+    width: 175px; 
+    border-radius: 2rem;
+}
+
+.dgl_product_square_overlay{
+    background-color: black; 
+    height: 185px; 
+    width: 175px; 
+    border-radius: 2rem; 
+    position: relative; 
+    margin-top: 50px;
+    opacity: 0.4;
+} 
+
+.dgl_product_square_outline{
+    background-color: black; 
+    height: 185px; 
+    width: 175px; 
+    border-radius: 2rem; 
+    position: relative; 
+    z-index: -2; 
+    margin-top: 50px;
+} 
+
+.dgl_basket_icon{
+    display: block;
+    border-radius: 1.25rem; 
+    width: 60px; 
+    height: 60px; 
+    opacity: 0.5; 
+    background-color: #c35353; 
+    margin-top: -165px; 
+    margin-left: 118px;
+}
+
+.dgl_heart_icon{
+    display: block;
+    border-radius: 1.25rem; 
+    width: 60px; 
+    height: 60px; 
+    opacity: 0.5; 
+    background-color: #53bbc3; 
+    margin-top: 35px;
+    margin-left: 118px;
+}
+
+.dgl_share_icon{
+    display: block;
+    border-radius: 1.25rem; 
+    width: 60px; 
+    height: 60px; 
+    opacity: 0.5; 
+    background-color: #5cc353; 
+    margin-top: -58px;
+    margin-left: 25px;
+}
+}
+
+
+@media screen and (max-width: 575px) {
+
+    .dgl_basket_icon{
+        display: block;
+        border-radius: 1.25rem; 
+        width: 60px; 
+        height: 60px; 
+        opacity: 0.5; 
+        background-color: #c35353; 
+        margin-top: -165px; 
+        margin-left: 118px;
+    }
+
+    .dgl_heart_icon{
+        display: block;
+        border-radius: 1.25rem; 
+        width: 60px; 
+        height: 60px; 
+        opacity: 0.5; 
+        background-color: #53bbc3; 
+        margin-top: 35px;
+        margin-left: 118px;
+    }
+
+    .dgl_share_icon{
+        display: block;
+        border-radius: 1.25rem; 
+        width: 60px; 
+        height: 60px; 
+        opacity: 0.5; 
+        background-color: #5cc353; 
+        margin-top: -58px;
+        margin-left: 25px;
+    }
+
+}
+
