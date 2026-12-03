@@ -2,6 +2,7 @@
     <head>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
   <link rel="stylesheet" href="site_style.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
     
 </head>
 
@@ -108,10 +109,10 @@
 
         <div class="col-sm-3 m-4">
             <div class="container">
-                <div class="dgl_product_square" style="background-image: url('CosMorphThumb.JPG');">
+                <button type="button" data-bs-toggle="modal" data-bs-target="#cosModal" class="dgl_product_square" style="background-image: url('CosMorphThumb.JPG');">
                     <div class="dgl_product_square_outline mt-3 ms-2">
                     </div>
-                </div>
+                </button>
             </div>
         </div>
 
@@ -135,24 +136,88 @@
 
         <div class="col-sm-3 m-4">
             <div class="container">
-                <div class="dgl_product_square" style="background-image: url('RhinoMorphThumb.PNG');">
+                <button type="button" data-bs-toggle="modal" data-bs-target="#rhinoMorphModal" class="dgl_product_square" style="background-image: url('RhinoMorphThumb.PNG');">
                     <div class="dgl_product_square_outline mt-3 ms-2">
                     </div>
-                </div>
+                </button>
             </div>
         </div>
 
         <div class="col-sm-3 m-4">
             <div class="container">
-                <div class="dgl_product_square" style="background-image: url('SnowStaffThumb.PNG');">
+                <button type="button" data-bs-toggle="modal" data-bs-target="#magiStaffModal" class="dgl_product_square" style="background-image: url('SnowStaffThumb.PNG');">
                     <div class="dgl_product_square_outline mt-3 ms-2">
                     </div>
-                </div>
+                </button>
             </div>
         </div>
    
     </div>
 
+    <!-- Button trigger modal -->
+
+    <!-- Modals -->
+
+
+        <!-- Cosmic Fury Morpher Modal -->
+        <div class="modal fade" id="cosModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModalLabel">3D Printed Power Rangers Cosmic Fury Morpher</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <iframe width="420" height="315" src="https://www.youtube.com/embed/ZJOnNG7ZE4I?si=9Uv3q478C__r_RD9">
+                        </iframe>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                        <button type="button" class="btn btn-primary">Save changes</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Rhino Morph Modal -->
+        <div class="modal fade" id="rhinoMorphModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModalLabel">Power Rangers Jungle Fury Rhino Morpher! 3D Printed Replica/Prop! </h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <iframe width="420" height="315" src="https://www.youtube.com/embed/mbgtil4wTXc?si=50H5YvTtIuTiI6xn">
+                        </iframe>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                        <button type="button" class="btn btn-primary">Save changes</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mystic Force Magu Staff Modal -->
+        <div class="modal fade" id="magiStaffModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModalLabel">Power Rangers Mystic Force / Magi Ranger (マジレンジャー)Magi Staff (マジスティック)</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <iframe width="420" height="315" src="https://www.youtube.com/embed/videoseries?si=GolKfUt_vn8ZQOgY&amp;list=PLZBdfOuHVfqmywHJyIYhfz3O95N2npedc">
+                        </iframe>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                        <button type="button" class="btn btn-primary">Save changes</button>
+                    </div>
+                </div>
+            </div>
+        </div>
 
     </body>
 
