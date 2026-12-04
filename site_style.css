@@ -5,6 +5,10 @@
     /* margin: 10% 0; */
 }
 
+.hqnIJI{
+    color: white;
+}
+
 .dgl_product_square{
     background-color: #53bbc3; 
     background-size: 100%;
@@ -79,6 +83,7 @@
 .dgl_splashscreen{
     display:flex;
     justify-content: center; 
+    margin-top: 2.5%;
     align-items: center;
     background-image: url("../CosmicFury_Morpher_Thumbnail_Image.JPG");
     background-repeat: no-repeat;
@@ -102,7 +107,7 @@
 .dgl_footer_newsletter{
     display: flex; 
     justify-content: center;
-    background-color: #56bfc6;
+    background-color: #1ae36f;
     border-radius: 1.75rem;
     border-style: thick;
     border-color: black;
@@ -114,7 +119,7 @@
 }
 
 .dgl_footer_newsletter_box{
-    background-color: #53bbc3;
+    background-color: black;
     display: flex;
     justify-content: center;
     width: 100%;
@@ -133,7 +138,7 @@
 .elfsight_card{
     display: flex; 
     justify-content: center; 
-    background-color: #56bfc6; 
+    background-color: black; 
     padding: 5% 10% 5%;
     border-radius: 1.75rem;
     margin: 10% 0 10%;
